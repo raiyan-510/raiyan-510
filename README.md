@@ -1,64 +1,97 @@
 <!--
   OVERSEER | GitHub Profile
-  Keep project descriptions and technology claims aligned with the actual repositories.
+  Visual direction: charcoal, muted silver, deep burgundy.
 -->
 
 <div align="center">
 
 # OVERSEER
 
-### Software Developer · Builder of AI-powered systems and developer tools
+### SOFTWARE DEVELOPER  /  SYSTEM BUILDER
 
-Building practical software, automation, and connected systems.
+*Engineering practical tools. Building connected systems. Improving with every release.*
 
-[![GitHub followers](https://img.shields.io/github/followers/raiyan-510?style=for-the-badge&logo=github&label=Followers)](https://github.com/raiyan-510?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=raiyan-510&style=for-the-badge&color=7b2638)](https://github.com/raiyan-510)
+<br/>
+
+<a href="https://github.com/raiyan-510?tab=followers">
+  <img src="https://img.shields.io/github/followers/raiyan-510?label=FOLLOWERS&style=flat-square&color=8f3548&labelColor=0d1117" alt="GitHub followers" />
+</a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=raiyan-510&label=PROFILE+VIEWS&color=8f3548&style=flat-square" alt="Profile views" />
 
 </div>
 
 ---
 
-## About
+## 01 / PROFILE
 
-I develop software with an interest in backend engineering, automation, AI integrations, and tools that solve practical problems.
+I build software focused on **backend systems, automation, AI integrations, and developer tools**. My work centres on turning ideas into functional projects through experimentation, testing, and iteration.
 
-- Building and maintaining real-world projects.
-- Exploring system design, APIs, databases, and automation.
-- Improving through experimentation, testing, and iteration.
+| FOCUS | INTERESTS |
+|:--|:--|
+| Backend Development | APIs · Databases · System Design |
+| Automation | Workflows · Integrations · Tooling |
+| AI Systems | AI-powered applications · Discord infrastructure |
 
-## Featured Projects
+---
 
-| Project | Overview |
-| --- | --- |
-| [JARVIS](https://github.com/raiyan-510/JARVIS) | AI-powered Discord infrastructure and community automation. |
-| [AETHER](https://github.com/raiyan-510/AETHER) | An independent systems and integration project. |
-| [SteamDrive](https://github.com/raiyan-510/SteamDrive) | A utility project for organizing and working with game libraries. |
-| [MIS](https://github.com/raiyan-510/MIS) | Software project for school administration workflows. |
-
-## Technology
+## 02 / SELECTED WORK
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/raiyan-510/JARVIS">JARVIS</a></h3>
+      <sub>AI · DISCORD · AUTOMATION</sub>
+      <p>AI-powered Discord infrastructure for community management, automation, and intelligent interactions.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/raiyan-510/AETHER">AETHER</a></h3>
+      <sub>SYSTEMS · INTEGRATIONS</sub>
+      <p>An independent systems and integration project, designed separately from the JARVIS ecosystem.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/raiyan-510/SteamDrive">SteamDrive</a></h3>
+      <sub>GAMING · UTILITIES</sub>
+      <p>A utility project for organizing and working with game libraries.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/raiyan-510/MIS">MIS</a></h3>
+      <sub>SOFTWARE · ADMINISTRATION</sub>
+      <p>A school administration software project focused on practical workflows.</p>
+    </td>
+  </tr>
+</table>
 
 </div>
 
-## GitHub Overview
+---
+
+## 03 / TECHNOLOGY
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=raiyan-510&hide_border=true&background=0D1117&ring=C45B68&fire=C45B68&currStreakLabel=C45B68&sideLabels=C9D1D9&dates=8B949E)
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+<img src="https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=4E9BCD" alt="SQLite" />
+<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
 
 </div>
 
-## Contribution Activity
+---
+
+## 04 / GITHUB ACTIVITY
 
 <div align="center">
+
+<img src="https://streak-stats.demolab.com?user=raiyan-510&hide_border=true&background=0D1117&ring=C45B68&fire=C45B68&currStreakLabel=C45B68&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+
+<br/><br/>
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=raiyan-510&bg_color=0D1117&color=C9D1D9&line=9B3A49&point=C45B68&area=true&hide_border=true" alt="Overseer's GitHub contribution activity graph" width="100%" />
 
@@ -68,6 +101,7 @@ I develop software with an interest in backend engineering, automation, AI integ
 
 <div align="center">
 
-**BUILD WITH PURPOSE. IMPROVE WITH EVERY RELEASE.**
+### BUILD WITH PURPOSE.
+<sub>OBSERVE. DESIGN. EXECUTE.</sub>
 
 </div>
