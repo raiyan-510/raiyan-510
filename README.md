@@ -58,7 +58,7 @@ I develop software with an interest in backend engineering, automation, AI integ
 
 ## Contribution Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=raiyan-510&bg_color=0D1117&color=C9D1D9&line=9B3A49&point=C45B68&area=true&hide_border=true)
+![Activity Graph](https://camo.githubusercontent.com/25532b7f42a29e86d1bd2ec092225f4d604b16e1116972b2153116820380a2b7/68747470733a2f2f6769746875622d726561646d652d61637469766974792d67726170682e76657263656c2e6170702f67726170683f757365cm5hbWU9cmFpeWFuLTUxMCZiZ19jb2xvcj0wRDExMTcmY29sb3I9QzlEMUQ5JmxpbmU9OUIzQTQ5JnBvaW50PUM0NUI2OCZhcmVhPXRydWUmaGlkZV9ib3JkZXI9dHJ1ZQ==)
 
 ---
 
