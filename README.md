@@ -60,7 +60,7 @@ I develop software with an interest in backend engineering, automation, AI integ
 
 <div align="center">
 
-<img src="https://camo.githubusercontent.com/25532b7f42a29e86d1bd2ec092225f4d604b16e1116972b2153116820380a2b7/68747470733a2f2f6769746875622d726561646d652d61637469766974792d67726170682e76657263656c2e6170702f67726170683f757365726e616d653d72616979616e2d3531302662675f636f6c6f723d30443131313726636f6c6f723d433944314439266c696e653d39423341343926706f696e743d43343542363826617265613d7472756526686964655f626f726465723d74727565" alt="Overseer's GitHub contribution activity graph" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=raiyan-510&bg_color=0D1117&color=C9D1D9&line=9B3A49&point=C45B68&area=true&hide_border=true" alt="Overseer's GitHub contribution activity graph" width="100%" />
 
 </div>
 
