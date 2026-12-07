@@ -52,17 +52,13 @@ I develop software with an interest in backend engineering, automation, AI integ
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=raiyan-510&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C45B68&icon_color=C45B68&text_color=C9D1D9&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=raiyan-510&layout=compact&hide_border=true&bg_color=0D1117&title_color=C45B68&text_color=C9D1D9)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=raiyan-510&hide_border=true&background=0D1117&ring=C45B68&fire=C45B68&currStreakLabel=C45B68&sideLabels=C9D1D9&dates=8B949E)
 
 </div>
 
 ## Contribution Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=raiyan-510&bg_color=0D1117&color=C9D1D9&line=9B3A49&point=C45B68&area=true&hide_border=true)](https://github.com/raiyan-510)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=raiyan-510&bg_color=0D1117&color=C9D1D9&line=9B3A49&point=C45B68&area=true&hide_border=true)
 
 ---
 
