@@ -13,7 +13,7 @@
 
 <br/>
 
-<a href="https://github.com/raiyan-510?tab=followers">FOLLOWERS</a>
+<img src="https://img.shields.io/badge/FOCUS-BACKEND%20%26%20AI-8f3548?style=flat-square&labelColor=0d1117" alt="Focus: Backend and AI" />
 &nbsp;
 <img src="https://komarev.com/ghpvc/?username=raiyan-510&label=PROFILE+VIEWS&color=8f3548&style=flat-square" alt="Profile views" />
 
