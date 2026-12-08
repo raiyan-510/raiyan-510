@@ -14,7 +14,7 @@
 <br/>
 
 <a href="https://github.com/raiyan-510?tab=followers">
-  <img src="https://img.shields.io/github/followers/raiyan-510?label=FOLLOWERS&style=flat-square&color=8f3548&labelColor=0d1117" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/followers/raiyan-510?label=FOLLOWERS&style=flat-square&color=8f3548&labelColor=0d1117&cacheSeconds=300&v=2" alt="GitHub followers" />
 </a>
 &nbsp;
 <img src="https://komarev.com/ghpvc/?username=raiyan-510&label=PROFILE+VIEWS&color=8f3548&style=flat-square" alt="Profile views" />
