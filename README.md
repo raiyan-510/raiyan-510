@@ -13,7 +13,7 @@
 
 <br/>
 
-[![FOLLOWERS](https://img.shields.io/github/followers/raiyan-510?style=flat-square&label=FOLLOWERS&color=8f3548&labelColor=0d1117)](https://github.com/raiyan-510?tab=followers)
+<a href="https://github.com/raiyan-510?tab=followers">FOLLOWERS</a>
 &nbsp;
 <img src="https://komarev.com/ghpvc/?username=raiyan-510&label=PROFILE+VIEWS&color=8f3548&style=flat-square" alt="Profile views" />
 
