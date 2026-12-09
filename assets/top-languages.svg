@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" role="img" aria-labelledby="title description">
+  <title id="title">Private-aware programming language statistics</title>
+  <desc id="description">The live language breakdown will appear after the read-only GitHub token is configured.</desc>
+  <style>
+    .heading{font:600 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:1.6px;fill:#c9d1d9}
+    .meta{font:10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:1px;fill:#8b949e}
+    .status{font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#c9d1d9}
+  </style>
+  <rect x="0.5" y="0.5" width="719" height="219" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <text x="28" y="34" class="heading">TOP LANGUAGES</text>
+  <text x="692" y="34" text-anchor="end" class="meta">PRIVATE + PUBLIC / ALL OWNED REPOSITORIES</text>
+  <line x1="28" y1="49" x2="692" y2="49" stroke="#30363d"/>
+  <rect x="28" y="78" width="664" height="12" rx="6" fill="#252b33"/>
+  <text x="360" y="133" text-anchor="middle" class="status">Awaiting private repository access</text>
+  <text x="360" y="157" text-anchor="middle" class="meta">Add the LANGUAGE_STATS_TOKEN repository secret to generate live statistics.</text>
+  <text x="28" y="204" class="meta">GITHUB LINGUIST BYTE SHARE · AUTOMATIC WEEKLY REFRESH</text>
+</svg>
