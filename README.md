@@ -35,36 +35,50 @@ I build software focused on **backend systems, automation, AI integrations, and 
 
 ## 02 / SELECTED WORK
 
-<div align="center">
+A selection of projects across AI infrastructure, integrations, desktop utilities, and school operations.
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <sub><strong>01 / AI & COMMUNITY INFRASTRUCTURE</strong></sub>
       <h3><a href="https://github.com/raiyan-510/JARVIS">JARVIS</a></h3>
-      <sub>AI · DISCORD · AUTOMATION</sub>
-      <p>AI-powered Discord infrastructure for community management, automation, and intelligent interactions.</p>
+      <p>An AI-powered Discord platform built for community operations, server management, automation, and intelligent interactions.</p>
+      <sub><strong>CORE AREA</strong></sub><br/>
+      AI integration · Discord systems · Automation
+      <br/><br/>
+      <a href="https://github.com/raiyan-510/JARVIS"><strong>VIEW REPOSITORY →</strong></a>
     </td>
     <td width="50%" valign="top">
+      <sub><strong>02 / AI INTEGRATION PLATFORM</strong></sub>
       <h3><a href="https://github.com/raiyan-510/AETHER">AETHER</a></h3>
-      <sub>SYSTEMS · INTEGRATIONS</sub>
-      <p>An independent systems and integration project, designed separately from the JARVIS ecosystem.</p>
+      <p>A separate integration and orchestration platform designed to connect AI assistants with external services through a controlled, permission-aware layer.</p>
+      <sub><strong>CORE AREA</strong></sub><br/>
+      MCP · Integrations · Authorization
+      <br/><br/>
+      <a href="https://github.com/raiyan-510/AETHER"><strong>VIEW REPOSITORY →</strong></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <sub><strong>03 / WINDOWS · GAMING UTILITY</strong></sub>
       <h3><a href="https://github.com/raiyan-510/SteamDrive">SteamDrive</a></h3>
-      <sub>GAMING · UTILITIES</sub>
-      <p>A utility project for organizing and working with game libraries.</p>
+      <p>A keyboard-driven Steam library launcher designed to run from a registered USB drive, with automatic drive detection and a visual terminal interface.</p>
+      <sub><strong>CORE AREA</strong></sub><br/>
+      PowerShell · Windows · Steam library
+      <br/><br/>
+      <a href="https://github.com/raiyan-510/SteamDrive"><strong>VIEW REPOSITORY →</strong></a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/raiyan-510/MIS">MIS</a></h3>
-      <sub>SOFTWARE · ADMINISTRATION</sub>
-      <p>A school administration software project focused on practical workflows.</p>
+      <sub><strong>04 / EDUCATION · DIGITAL OPERATIONS</strong></sub>
+      <h3><a href="https://github.com/raiyan-510/MIS">Manchester International School</a></h3>
+      <p>A modular school operations platform. Its current admit-card module supports student details, photo uploads, print queues, and A4 layouts.</p>
+      <sub><strong>CORE AREA</strong></sub><br/>
+      Web development · School administration · Print workflows
+      <br/><br/>
+      <a href="https://github.com/raiyan-510/MIS"><strong>VIEW REPOSITORY →</strong></a>
     </td>
   </tr>
 </table>
-
-</div>
 
 ---
 
