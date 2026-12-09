@@ -110,6 +110,13 @@ I’m a software developer focused on turning ideas into useful, working softwar
 
 </div>
 
+<div align="center">
+  <br/>
+  <sub><strong>TOP LANGUAGES</strong> &nbsp; / &nbsp; REPOSITORY BREAKDOWN</sub>
+  <br/><br/>
+  <img src="https://beautiful-github-homepage.vercel.app/api/top-langs/?username=raiyan-510&hide_title=false&layout=compact&theme=gotham" alt="Overseer's most-used programming languages across public repositories" height="150" />
+</div>
+
 ---
 
 ## 04 / GITHUB ACTIVITY
