@@ -49,7 +49,7 @@ I’m a software developer focused on turning ideas into useful, working softwar
   <tr>
     <td width="50%" valign="top" bgcolor="#111318">
       <sub><strong>01 / AI SYSTEMS</strong></sub>
-      <p><img src="./assets/projects/jarvis.png" alt="JARVIS project logo" width="100%" /></p>
+      <p><img src="./assets/projects/jarvis-frame.svg" alt="JARVIS project logo" width="100%" /></p>
       <h3><a href="https://github.com/raiyan-510/JARVIS">JARVIS</a></h3>
       <p>An AI-powered Discord platform for community operations, server management, automation, and intelligent interactions.</p>
       <p>
@@ -61,7 +61,7 @@ I’m a software developer focused on turning ideas into useful, working softwar
     </td>
     <td width="50%" valign="top" bgcolor="#111318">
       <sub><strong>02 / INTEGRATION ARCHITECTURE</strong></sub>
-      <p><img src="./assets/projects/aether.png" alt="AETHER project logo" width="100%" /></p>
+      <p><img src="./assets/projects/aether-frame.svg" alt="AETHER project logo" width="100%" /></p>
       <h3><a href="https://github.com/raiyan-510/AETHER">AETHER</a></h3>
       <p>A separate AI integration and orchestration platform, designed to connect assistants with external services through a controlled, permission-aware layer.</p>
       <p>
@@ -75,7 +75,7 @@ I’m a software developer focused on turning ideas into useful, working softwar
   <tr>
     <td width="50%" valign="top" bgcolor="#111318">
       <sub><strong>03 / WINDOWS UTILITIES</strong></sub>
-      <p><img src="./assets/projects/steamdrive.png" alt="SteamDrive project logo" width="100%" /></p>
+      <p><img src="./assets/projects/steamdrive-frame.svg" alt="SteamDrive project logo" width="100%" /></p>
       <h3><a href="https://github.com/raiyan-510/SteamDrive">SteamDrive</a></h3>
       <p>A PowerShell utility that detects its registered USB drive, discovers games installed on the current PC, and launches them through Steam.</p>
       <p>
