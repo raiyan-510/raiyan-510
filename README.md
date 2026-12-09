@@ -35,51 +35,62 @@ I build software focused on **backend systems, automation, AI integrations, and 
 
 ## 02 / SELECTED WORK
 
-A selection of projects across AI infrastructure, integrations, desktop utilities, and school operations.
+<div align="center">
 
-<table>
+<sub>ENGINEERING PORTFOLIO / FOUR SELECTED PROJECTS</sub>
+
+</div>
+
+<table width="100%" cellpadding="16" cellspacing="8">
   <tr>
-    <td width="50%" valign="top">
-      <sub><strong>01 / AI & COMMUNITY INFRASTRUCTURE</strong></sub>
+    <td width="50%" valign="top" bgcolor="#111318">
+      <sub><strong>01 / AI SYSTEMS</strong></sub>
       <h3><a href="https://github.com/raiyan-510/JARVIS">JARVIS</a></h3>
-      <p>An AI-powered Discord platform built for community operations, server management, automation, and intelligent interactions.</p>
-      <sub><strong>CORE AREA</strong></sub><br/>
-      AI integration · Discord systems · Automation
-      <br/><br/>
-      <a href="https://github.com/raiyan-510/JARVIS"><strong>VIEW REPOSITORY →</strong></a>
+      <p>An AI-powered Discord platform for community operations, server management, automation, and intelligent interactions.</p>
+      <p>
+        <img src="https://img.shields.io/badge/AI-Integration-8f3548?style=flat-square" alt="AI Integration" />
+        <img src="https://img.shields.io/badge/Discord-Infrastructure-30363d?style=flat-square" alt="Discord Infrastructure" />
+        <img src="https://img.shields.io/badge/Automation-Systems-30363d?style=flat-square" alt="Automation Systems" />
+      </p>
+      <a href="https://github.com/raiyan-510/JARVIS"><strong>EXPLORE REPOSITORY ↗</strong></a>
     </td>
-    <td width="50%" valign="top">
-      <sub><strong>02 / AI INTEGRATION PLATFORM</strong></sub>
+    <td width="50%" valign="top" bgcolor="#111318">
+      <sub><strong>02 / INTEGRATION ARCHITECTURE</strong></sub>
       <h3><a href="https://github.com/raiyan-510/AETHER">AETHER</a></h3>
-      <p>A separate integration and orchestration platform designed to connect AI assistants with external services through a controlled, permission-aware layer.</p>
-      <sub><strong>CORE AREA</strong></sub><br/>
-      MCP · Integrations · Authorization
-      <br/><br/>
-      <a href="https://github.com/raiyan-510/AETHER"><strong>VIEW REPOSITORY →</strong></a>
+      <p>A separate AI integration and orchestration platform, designed to connect assistants with external services through a controlled, permission-aware layer.</p>
+      <p>
+        <img src="https://img.shields.io/badge/MCP-Protocol-8f3548?style=flat-square" alt="MCP" />
+        <img src="https://img.shields.io/badge/Integrations-Services-30363d?style=flat-square" alt="Integrations" />
+        <img src="https://img.shields.io/badge/Access-Control-30363d?style=flat-square" alt="Access Control" />
+      </p>
+      <a href="https://github.com/raiyan-510/AETHER"><strong>EXPLORE REPOSITORY ↗</strong></a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <sub><strong>03 / WINDOWS · GAMING UTILITY</strong></sub>
+    <td width="50%" valign="top" bgcolor="#111318">
+      <sub><strong>03 / WINDOWS UTILITIES</strong></sub>
       <h3><a href="https://github.com/raiyan-510/SteamDrive">SteamDrive</a></h3>
-      <p>A keyboard-driven Steam library launcher designed to run from a registered USB drive, with automatic drive detection and a visual terminal interface.</p>
-      <sub><strong>CORE AREA</strong></sub><br/>
-      PowerShell · Windows · Steam library
-      <br/><br/>
-      <a href="https://github.com/raiyan-510/SteamDrive"><strong>VIEW REPOSITORY →</strong></a>
+      <p>A keyboard-driven Steam library launcher built around a registered USB drive, with automatic drive detection and a visual terminal interface.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PowerShell-Scripting-8f3548?style=flat-square" alt="PowerShell" />
+        <img src="https://img.shields.io/badge/Windows-Utility-30363d?style=flat-square" alt="Windows Utility" />
+        <img src="https://img.shields.io/badge/Steam-Library-30363d?style=flat-square" alt="Steam Library" />
+      </p>
+      <a href="https://github.com/raiyan-510/SteamDrive"><strong>EXPLORE REPOSITORY ↗</strong></a>
     </td>
-    <td width="50%" valign="top">
-      <sub><strong>04 / EDUCATION · DIGITAL OPERATIONS</strong></sub>
+    <td width="50%" valign="top" bgcolor="#111318">
+      <sub><strong>04 / EDUCATION SYSTEMS</strong></sub>
       <h3><a href="https://github.com/raiyan-510/MIS">Manchester International School</a></h3>
-      <p>A modular school operations platform. Its current admit-card module supports student details, photo uploads, print queues, and A4 layouts.</p>
-      <sub><strong>CORE AREA</strong></sub><br/>
-      Web development · School administration · Print workflows
-      <br/><br/>
-      <a href="https://github.com/raiyan-510/MIS"><strong>VIEW REPOSITORY →</strong></a>
+      <p>A modular school operations platform. The current admit-card module handles student records, optional photo uploads, print queues, and A4 layouts.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Web-Development-8f3548?style=flat-square" alt="Web Development" />
+        <img src="https://img.shields.io/badge/School-Administration-30363d?style=flat-square" alt="School Administration" />
+        <img src="https://img.shields.io/badge/Print-A4_Workflows-30363d?style=flat-square" alt="A4 Print Workflows" />
+      </p>
+      <a href="https://github.com/raiyan-510/MIS"><strong>EXPLORE REPOSITORY ↗</strong></a>
     </td>
   </tr>
 </table>
-
 ---
 
 ## 03 / TECHNOLOGY
