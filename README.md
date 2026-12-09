@@ -49,6 +49,7 @@ I’m a software developer focused on turning ideas into useful, working softwar
   <tr>
     <td width="50%" valign="top" bgcolor="#111318">
       <sub><strong>01 / AI SYSTEMS</strong></sub>
+      <p><img src="./assets/projects/jarvis.png" alt="JARVIS project logo" width="100%" /></p>
       <h3><a href="https://github.com/raiyan-510/JARVIS">JARVIS</a></h3>
       <p>An AI-powered Discord platform for community operations, server management, automation, and intelligent interactions.</p>
       <p>
