@@ -1,17 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" role="img" aria-labelledby="title description">
-  <title id="title">Private-aware programming language statistics</title>
-  <desc id="description">The live language breakdown will appear after the read-only GitHub token is configured.</desc>
+  <title id="title">Top programming languages across public and selected private repositories</title>
+  <desc id="description">Aggregated GitHub language byte proportions from 8 configured repositories. Repository names are not displayed.</desc>
   <style>
     .heading{font:600 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:1.6px;fill:#c9d1d9}
     .meta{font:10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:1px;fill:#8b949e}
-    .status{font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#c9d1d9}
+    .language{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#c9d1d9}
+    .percent{font:600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#e6edf3}
   </style>
   <rect x="0.5" y="0.5" width="719" height="219" rx="8" fill="#0d1117" stroke="#30363d"/>
   <text x="28" y="34" class="heading">TOP LANGUAGES</text>
-  <text x="692" y="34" text-anchor="end" class="meta">PRIVATE + PUBLIC / ALL OWNED REPOSITORIES</text>
+  <text x="692" y="34" text-anchor="end" class="meta">PRIVATE + PUBLIC / SELECTED REPOSITORIES</text>
   <line x1="28" y1="49" x2="692" y2="49" stroke="#30363d"/>
   <rect x="28" y="78" width="664" height="12" rx="6" fill="#252b33"/>
-  <text x="360" y="133" text-anchor="middle" class="status">Awaiting private repository access</text>
-  <text x="360" y="157" text-anchor="middle" class="meta">Add the LANGUAGE_STATS_TOKEN repository secret to generate live statistics.</text>
-  <text x="28" y="204" class="meta">GITHUB LINGUIST BYTE SHARE · AUTOMATIC WEEKLY REFRESH</text>
+  <clipPath id="bar-clip"><rect x="28" y="78" width="664" height="12" rx="6"/></clipPath>
+  <g clip-path="url(#bar-clip)"><rect x="28.00" y="78" width="353.02" height="12" fill="#c56b55"/><rect x="381.02" y="78" width="294.04" height="12" fill="#d6b45b"/><rect x="675.06" y="78" width="10.71" height="12" fill="#8b79c6"/><rect x="685.77" y="78" width="5.92" height="12" fill="#648db5"/><rect x="691.69" y="78" width="0.30" height="12" fill="#5b8fd6"/><rect x="691.99" y="78" width="0.01" height="12" fill="#a18b78"/></g>
+  
+    <circle cx="33" cy="121" r="4" fill="#c56b55"/>
+    <text x="45" y="126" class="language">HTML</text>
+    <text x="222" y="126" text-anchor="end" class="percent">53.2%</text>
+    <circle cx="257" cy="121" r="4" fill="#d6b45b"/>
+    <text x="269" y="126" class="language">JavaScript</text>
+    <text x="446" y="126" text-anchor="end" class="percent">44.3%</text>
+    <circle cx="481" cy="121" r="4" fill="#8b79c6"/>
+    <text x="493" y="126" class="language">CSS</text>
+    <text x="670" y="126" text-anchor="end" class="percent">1.6%</text>
+    <circle cx="33" cy="163" r="4" fill="#648db5"/>
+    <text x="45" y="168" class="language">PowerShell</text>
+    <text x="222" y="168" text-anchor="end" class="percent">0.9%</text>
+    <circle cx="257" cy="163" r="4" fill="#5b8fd6"/>
+    <text x="269" y="168" class="language">TypeScript</text>
+    <text x="446" y="168" text-anchor="end" class="percent">0.0%</text>
+    <circle cx="481" cy="163" r="4" fill="#a18b78"/>
+    <text x="493" y="168" class="language">Batchfile</text>
+    <text x="670" y="168" text-anchor="end" class="percent">0.0%</text>
+  <text x="28" y="204" class="meta">GITHUB LINGUIST BYTE SHARE · 8 REPOSITORIES · UPDATED 2026-12-09</text>
 </svg>
