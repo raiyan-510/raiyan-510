@@ -1,0 +1,38 @@
+name: Private-Aware Language Stats
+
+on:
+  schedule:
+    - cron: "41 2 * * 1"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/language-stats.yml"
+      - ".github/scripts/generate-language-stats.mjs"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate language breakdown
+        env:
+          GH_TOKEN: ${{ secrets.LANGUAGE_STATS_TOKEN }}
+        run: node .github/scripts/generate-language-stats.mjs
+
+      - name: Commit updated language card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/top-languages.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(profile): refresh private-aware language stats"
+            git push
+          fi
