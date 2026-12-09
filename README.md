@@ -110,6 +110,18 @@ I’m a software developer focused on turning ideas into useful, working softwar
 
 </div>
 
+<div align="center">
+
+<br/>
+
+<sub>TOP LANGUAGES &nbsp; / &nbsp; PRIVATE + PUBLIC REPOSITORIES</sub>
+
+<br/><br/>
+
+<img src="./assets/top-languages.svg" alt="Programming language distribution across public and private repositories" width="100%" />
+
+</div>
+
 ---
 
 ## 04 / GITHUB ACTIVITY
