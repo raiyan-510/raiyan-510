@@ -87,7 +87,7 @@ I’m a software developer focused on turning ideas into useful, working softwar
     </td>
     <td width="50%" valign="top" bgcolor="#111318">
       <sub><strong>04 / EDUCATION SYSTEMS</strong></sub>
-      <p align="center"><img src="./assets/projects/mis.png" alt="Manchester International School logo" width="220" /></p>
+      <p><img src="./assets/projects/mis-frame.svg" alt="Manchester International School logo" width="100%" /></p>
       <h3><a href="https://github.com/raiyan-510/MIS">Manchester International School</a></h3>
       <p>A modular school operations platform. The current admit-card module handles student records, optional photo uploads, print queues, and A4 layouts.</p>
       <p>
