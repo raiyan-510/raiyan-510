@@ -23,29 +23,16 @@
 
 ## 01 / PROFILE
 
-<table width="100%" cellpadding="18" cellspacing="0">
-  <tr>
-    <td width="62%" valign="top" bgcolor="#111318">
-      <sub><strong>THE ENGINEERING APPROACH</strong></sub>
-      <h3>From ideas to working systems.</h3>
-      <p>I build software around <strong>backend engineering, automation, AI integrations, and developer tools</strong>. I focus on understanding how systems fit together, turning concepts into practical implementations, and refining them through testing and iteration.</p>
-      <p>
-        <img src="https://img.shields.io/badge/BACKEND-8f3548?style=flat-square&labelColor=0d1117" alt="Backend" />
-        <img src="https://img.shields.io/badge/AUTOMATION-30363d?style=flat-square&labelColor=0d1117" alt="Automation" />
-        <img src="https://img.shields.io/badge/AI_SYSTEMS-30363d?style=flat-square&labelColor=0d1117" alt="AI Systems" />
-      </p>
-    </td>
-    <td width="38%" valign="top" bgcolor="#171219">
-      <sub><strong>CORE DISCIPLINES</strong></sub>
-      <p><strong>01 / BACKEND</strong><br/><sub>APIs · Databases · System Design</sub></p>
-      <p><strong>02 / AUTOMATION</strong><br/><sub>Workflows · Integrations · Tooling</sub></p>
-      <p><strong>03 / AI SYSTEMS</strong><br/><sub>AI Applications · Discord Infrastructure</sub></p>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-<div align="right">
-  <sub>BUILDING THROUGH EXPERIMENTATION / TESTING / ITERATION</sub>
+### Curious by nature. Practical by design.
+
+I’m a software developer focused on turning ideas into useful, working software. I enjoy exploring how systems operate, connecting tools, solving implementation problems, and improving projects through real use and testing.
+
+<br/>
+
+<sub>BASED IN BANGLADESH &nbsp; / &nbsp; BUILDING IN PUBLIC &nbsp; / &nbsp; LEARNING BY SHIPPING</sub>
+
 </div>
 
 ---
