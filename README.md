@@ -87,7 +87,10 @@ I build software focused on **backend systems, automation, AI integrations, and 
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=raiyan-510&hide_border=true&background=0D1117&ring=C45B68&fire=C45B68&currStreakLabel=C45B68&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
+  <img src="./assets/contributions.light.svg" alt="GitHub contribution streak and 12-month contribution calendar" width="100%" />
+</picture>
 
 <br/><br/>
 
