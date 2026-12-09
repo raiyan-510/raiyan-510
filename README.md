@@ -60,6 +60,7 @@ I’m a software developer focused on turning ideas into useful, working softwar
     </td>
     <td width="50%" valign="top" bgcolor="#111318">
       <sub><strong>02 / INTEGRATION ARCHITECTURE</strong></sub>
+      <p><img src="./assets/projects/aether.png" alt="AETHER project logo" width="88" /></p>
       <h3><a href="https://github.com/raiyan-510/AETHER">AETHER</a></h3>
       <p>A separate AI integration and orchestration platform, designed to connect assistants with external services through a controlled, permission-aware layer.</p>
       <p>
@@ -73,8 +74,9 @@ I’m a software developer focused on turning ideas into useful, working softwar
   <tr>
     <td width="50%" valign="top" bgcolor="#111318">
       <sub><strong>03 / WINDOWS UTILITIES</strong></sub>
+      <p><img src="./assets/projects/steamdrive.png" alt="SteamDrive project logo" width="88" /></p>
       <h3><a href="https://github.com/raiyan-510/SteamDrive">SteamDrive</a></h3>
-      <p>A keyboard-driven Steam library launcher built around a registered USB drive, with automatic drive detection and a visual terminal interface.</p>
+      <p>A PowerShell utility that detects its registered USB drive, discovers games installed on the current PC, and launches them through Steam.</p>
       <p>
         <img src="https://img.shields.io/badge/PowerShell-Scripting-8f3548?style=flat-square" alt="PowerShell" />
         <img src="https://img.shields.io/badge/Windows-Utility-30363d?style=flat-square" alt="Windows Utility" />
@@ -95,6 +97,7 @@ I’m a software developer focused on turning ideas into useful, working softwar
     </td>
   </tr>
 </table>
+
 ---
 
 ## 03 / TECHNOLOGY
