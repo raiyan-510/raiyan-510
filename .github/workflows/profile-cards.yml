@@ -31,4 +31,25 @@ jobs:
           themes: light,dark
           palette: purple
           legend: scale
-          commit: true
+          commit: false
+      - name: Improve dark-theme text contrast
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          for path in Path("assets").glob("*.dark.svg"):
+              svg = path.read_text(encoding="utf-8")
+              svg = svg.replace("#9198a1", "#c9d1d9")
+              svg = svg.replace("#ab7df8", "#d2b8ff")
+              path.write_text(svg, encoding="utf-8")
+          PY
+
+      - name: Commit generated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(profile): refresh contribution card"
+            git push
+          fi
