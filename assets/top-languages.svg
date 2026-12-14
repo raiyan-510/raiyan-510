@@ -13,14 +13,14 @@
   <line x1="28" y1="49" x2="692" y2="49" stroke="#30363d"/>
   <rect x="28" y="78" width="664" height="12" rx="6" fill="#252b33"/>
   <clipPath id="bar-clip"><rect x="28" y="78" width="664" height="12" rx="6"/></clipPath>
-  <g clip-path="url(#bar-clip)"><rect x="28.00" y="78" width="353.02" height="12" fill="#c56b55"/><rect x="381.02" y="78" width="294.04" height="12" fill="#d6b45b"/><rect x="675.06" y="78" width="10.71" height="12" fill="#8b79c6"/><rect x="685.77" y="78" width="5.92" height="12" fill="#648db5"/><rect x="691.69" y="78" width="0.30" height="12" fill="#5b8fd6"/><rect x="691.99" y="78" width="0.01" height="12" fill="#a18b78"/></g>
+  <g clip-path="url(#bar-clip)"><rect x="28.00" y="78" width="352.03" height="12" fill="#c56b55"/><rect x="380.03" y="78" width="293.32" height="12" fill="#d6b45b"/><rect x="673.35" y="78" width="10.69" height="12" fill="#8b79c6"/><rect x="684.04" y="78" width="5.90" height="12" fill="#648db5"/><rect x="689.94" y="78" width="2.05" height="12" fill="#5b8fd6"/><rect x="691.99" y="78" width="0.01" height="12" fill="#a18b78"/></g>
   
     <circle cx="33" cy="121" r="4" fill="#c56b55"/>
     <text x="45" y="126" class="language">HTML</text>
-    <text x="222" y="126" text-anchor="end" class="percent">53.2%</text>
+    <text x="222" y="126" text-anchor="end" class="percent">53.0%</text>
     <circle cx="257" cy="121" r="4" fill="#d6b45b"/>
     <text x="269" y="126" class="language">JavaScript</text>
-    <text x="446" y="126" text-anchor="end" class="percent">44.3%</text>
+    <text x="446" y="126" text-anchor="end" class="percent">44.2%</text>
     <circle cx="481" cy="121" r="4" fill="#8b79c6"/>
     <text x="493" y="126" class="language">CSS</text>
     <text x="670" y="126" text-anchor="end" class="percent">1.6%</text>
@@ -29,9 +29,9 @@
     <text x="222" y="168" text-anchor="end" class="percent">0.9%</text>
     <circle cx="257" cy="163" r="4" fill="#5b8fd6"/>
     <text x="269" y="168" class="language">TypeScript</text>
-    <text x="446" y="168" text-anchor="end" class="percent">0.0%</text>
+    <text x="446" y="168" text-anchor="end" class="percent">0.3%</text>
     <circle cx="481" cy="163" r="4" fill="#a18b78"/>
     <text x="493" y="168" class="language">Batchfile</text>
     <text x="670" y="168" text-anchor="end" class="percent">0.0%</text>
-  <text x="28" y="204" class="meta">GITHUB LINGUIST BYTE SHARE · 8 REPOSITORIES · UPDATED 2026-12-09</text>
+  <text x="28" y="204" class="meta">GITHUB LINGUIST BYTE SHARE · 8 REPOSITORIES · UPDATED 2026-12-14</text>
 </svg>
